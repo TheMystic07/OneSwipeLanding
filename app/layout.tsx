@@ -8,8 +8,33 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "OneSwipe | Predict the future. One swipe at a time.",
-  description: "The Tinder-style prediction market on Solana. Swipe right for YES, left for NO.",
+  title: "OneSwipe | Predict. Swipe. Win.",
+  description: "The deepest prediction markets on Solana, aggregated into one addictive feed. Swipe right to long, left to short.",
+  keywords: ["Solana", "Prediction Market", "Crypto", "Trading", "Tinder for Finance", "OneSwipe", "Melle", "Treppa"],
+  openGraph: {
+    title: "OneSwipe | Predict the future.",
+    description: "The Tinder-style prediction market on Solana. Swipe right for YES, left for NO.",
+    url: "https://oneswipe.so",
+    siteName: "OneSwipe",
+    images: [
+      {
+        url: "https://oneswipe.so/og-image.jpg", // Placeholder, user can update real URL later
+        width: 1200,
+        height: 630,
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "OneSwipe | Predict. Swipe. Win.",
+    description: "The deepest prediction markets on Solana. No complexity. Just swipe.",
+    creator: "@gurshabad90",
+  },
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({
